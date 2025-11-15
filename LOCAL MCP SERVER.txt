@@ -1,0 +1,1 @@
+this folder contains an local mcp server code using mcp for claude
